@@ -1,0 +1,10 @@
+{
+  "project": "Neuro-Entropy-XAI",
+  "pipeline": [
+    "teacher_train",
+    "mine_all_layers",
+    "visualize_information_plane",
+    "prune_and_distill",
+    "benchmark_inference"
+  ]
+}
